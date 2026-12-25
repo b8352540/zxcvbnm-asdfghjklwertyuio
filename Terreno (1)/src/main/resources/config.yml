@@ -1,0 +1,4 @@
+# Os valores abaixo sao em blocos de AREA (X vezes Z). O terreno vai do fundo ao topo do mundo.
+terreno-inicial: 100   # quanto cada jogador tem no comeco
+bonus-boss: 250        # por Warden, Guardiao Anciao, Ender Dragon ou Wither
+bonus-kill: 100        # por matar outro jogador

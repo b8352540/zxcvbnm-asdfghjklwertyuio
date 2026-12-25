@@ -1,0 +1,28 @@
+name: Terreno
+version: '1.0.0'
+main: me.terreno.TerrenoPlugin
+api-version: '26.3'
+
+commands:
+  terreno:
+    description: Recebe a pa de terreno (subcomandos - apagar, info)
+  confiar:
+    description: Permite que um jogador construa nos seus terrenos
+    usage: /confiar <jogador>
+  desconfiar:
+    description: Tira a permissao de um jogador nos seus terrenos
+    usage: /desconfiar <jogador>
+  terrenorelic:
+    description: Recebe a reliquia invasora permanente
+    permission: terreno.admin
+  expurgo:
+    description: Inicia o expurgo (use "fim" para acabar)
+    permission: terreno.admin
+
+permissions:
+  terreno.admin:
+    description: Expurgo, reliquia e apagar terreno de outros
+    default: op
+  terreno.bypass:
+    description: Ignora a protecao dos terrenos
+    default: false
